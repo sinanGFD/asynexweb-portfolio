@@ -24,7 +24,7 @@ As the owner of AsynexWeb, I manage projects, communicate with clients, coordina
  Website
 
 🌐 https://asynexweb.com
-you can find several website's in that link which made by us
+you can find several website's / digital solutions / panels - in that link which made by us
 
 
 ---
